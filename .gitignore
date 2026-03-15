@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-electron/
+dist-web/
+resources/yt-dlp
+resources/yt-dlp.exe
+resources/ffmpeg
+resources/ffmpeg.exe
+.DS_Store
+*.log
