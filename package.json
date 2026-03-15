@@ -9,9 +9,9 @@
     "dev:electron": "wait-on http://localhost:5173 && electron .",
     "dev": "concurrently \"npm run dev:vite\" \"npm run dev:electron\"",
     "build": "vite build",
-    "dist:win": "vite build && electron-builder --win --publish-never",
-    "dist:mac": "vite build && electron-builder --mac --publish-never",
-    "dist:linux": "vite build && electron-builder --linux --publish-never",
+    "dist:win": "vite build && electron-builder --win --publish never",
+    "dist:mac": "vite build && electron-builder --mac --publish never",
+    "dist:linux": "vite build && electron-builder --linux --publish never",
     "dist:web": "vite build --config vite.web.config.js"
   },
   "dependencies": {
@@ -34,6 +34,7 @@
     "files": ["dist/**/*", "electron/**/*"],
     "win": { "target": "nsis" },
     "mac": { "target": "dmg", "category": "public.app-category.music" },
-    "linux": { "target": "AppImage" }
+    "linux": { "target": "AppImage" },
+  "publish": null
   }
 }
