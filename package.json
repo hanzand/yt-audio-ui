@@ -2,15 +2,16 @@
   "name": "yt-audio-ui",
   "version": "1.0.0",
   "description": "Audio extractor UI for yt-dlp and ffmpeg",
+  "author": "hanzand"
   "main": "electron/main.js",
   "scripts": {
     "dev:vite": "vite",
     "dev:electron": "wait-on http://localhost:5173 && electron .",
     "dev": "concurrently \"npm run dev:vite\" \"npm run dev:electron\"",
     "build": "vite build",
-    "dist:win": "vite build && electron-builder --win",
-    "dist:mac": "vite build && electron-builder --mac",
-    "dist:linux": "vite build && electron-builder --linux",
+    "dist:win": "vite build && electron-builder --win --publish-never",
+    "dist:mac": "vite build && electron-builder --mac --publish-never",
+    "dist:linux": "vite build && electron-builder --linux --publish-never",
     "dist:web": "vite build --config vite.web.config.js"
   },
   "dependencies": {
