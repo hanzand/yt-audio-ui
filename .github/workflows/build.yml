@@ -22,8 +22,7 @@ jobs:
 
       - name: Build Windows installer
         run: npm run dist:win
-        env:
-            GH_TOKEN:${{ secrets.GITHUB_TOKEN }}
+        env: GH_TOKEN:${{ secrets.GITHUB_TOKEN }}
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
@@ -45,8 +44,7 @@ jobs:
 
       - name: Build macOS DMG
         run: npm run dist:mac
-        env:
-            GH_TOKEN:${{ secrets.GITHUB_TOKEN }}
+        env: GH_TOKEN:${{ secrets.GITHUB_TOKEN }}
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
@@ -68,8 +66,7 @@ jobs:
 
       - name: Build Linux AppImage
         run: npm run dist:linux
-        env:
-            GH_TOKEN:${{ secrets.GITHUB_TOKEN }}
+        env: GH_TOKEN:${{ secrets.GITHUB_TOKEN }}
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
