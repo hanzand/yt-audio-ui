@@ -2,7 +2,7 @@
   "name": "yt-audio-ui",
   "version": "1.0.0",
   "description": "Audio extractor UI for yt-dlp and ffmpeg",
-  "author": "hanzand"
+  "author": "hanzand",
   "main": "electron/main.js",
   "scripts": {
     "dev:vite": "vite",
